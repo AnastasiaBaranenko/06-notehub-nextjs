@@ -38,9 +38,6 @@ toast.error('No notes found for your request.', {
       id: 'no-notes-found',});
  }},[isSuccess, data, search]);
 
-
-//  console.log(NoteList);
-// console.log(Pagination);
  return(
         <div className={css.app}>
           <Toaster position="top-right" reverseOrder={false} />

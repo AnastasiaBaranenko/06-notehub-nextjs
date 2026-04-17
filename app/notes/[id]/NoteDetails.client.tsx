@@ -3,7 +3,6 @@
 import css from './NoteDetails.module.css';
 import {fetchNoteById} from '@/lib/api';
 import { useQuery, keepPreviousData } from '@tanstack/react-query';
-import { useParams } from 'next/navigation';
 
 export interface NoteDetailsClientProps{
 id: string;
@@ -11,8 +10,6 @@ id: string;
 
 
 export function NoteDetailsClient({id}: NoteDetailsClientProps){
-  // const params = useParams();
-  // const id = params.id as string;
 
 const {data: note, isLoading, error} = useQuery({
     queryKey: ['memos',id],
@@ -26,7 +23,6 @@ const {data: note, isLoading, error} = useQuery({
   }
 
   if(error || !note){
-    // throw new Error();
     return <p>Something went wrong.</p>;
   }
 

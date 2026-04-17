@@ -7,8 +7,9 @@ notes: Note[];
 totalPages: number;
 }
 
+
 const key = process.env.NEXT_PUBLIC_NOTEHUB_TOKEN;
-const url = process.env.NEXT_PUBLIC_NOTEHUB_URL;
+const url = 'https://notehub-public.goit.study/api'
 
 export async function fetchNotes(search: string, page: number): Promise<Notes>{
 

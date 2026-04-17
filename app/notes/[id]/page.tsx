@@ -1,6 +1,5 @@
 import {NoteDetailsClient} from './NoteDetails.client';
 
-
 export type NotesProps = {
   params: Promise<{ id: string }>;
 };

@@ -8,7 +8,6 @@ export interface NoteDetailsClientProps{
 id: string;
 }
 
-
 export function NoteDetailsClient({id}: NoteDetailsClientProps){
 
 const {data: note, isLoading, error} = useQuery({
@@ -16,6 +15,7 @@ const {data: note, isLoading, error} = useQuery({
     queryFn: () => fetchNoteById(id, ),
     enabled: true,
     placeholderData: keepPreviousData,
+    refetchOnMount: false,
   })
 
   if(isLoading){
